@@ -35,4 +35,8 @@
  <p> - :iphone: <a href="https://www.instagram.com/renanalfenas_/">Instagram</a></p>
  <p> - :email:  <a href="mailto:renanalfenas.franca@gmail.com">Email</a></p>
 
+<br>
+<h2> :computer: Tecnologias mais usadas</h2>
+
+![GitHub Languages](https://github-languages-card.vercel.app/api/top-languages?username=renanalfenas26&theme=dark)
 
