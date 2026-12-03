@@ -33,6 +33,6 @@
  <h2>:paperclip: Conecte-se comigo</h2>
  <p> - :iphone: <a href="https://www.linkedin.com/in/renanalfenas/">linkedin</a></p>
  <p> - :iphone: <a href="https://www.instagram.com/renanalfenas_/">Instagram</a></p>
- <p> - :email:  <a href="renanalfenas.franca@gmail.com">Email</a></p>
+ <p> - :email:  <a href="mailt:renanalfenas.franca@gmail.com">Email</a></p>
 
 
